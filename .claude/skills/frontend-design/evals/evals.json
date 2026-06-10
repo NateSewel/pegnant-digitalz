@@ -1,0 +1,29 @@
+{
+  "skill_name": "frontend-design",
+  "evals": [
+    {
+      "id": 0,
+      "name": "coffee-roaster-landing",
+      "prompt": "Build a single-page landing site for 'Ember & Oak', a small-batch coffee roaster in Portland. A single self-contained HTML file with inline CSS/JS is fine. Make it feel like a real brand, not a template.",
+      "expected_output": "A self-contained HTML landing page with a clear, distinctive aesthetic direction; non-default fonts; committed palette; at least one memorable moment; runs in a browser.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 1,
+      "name": "pricing-restyle-bland",
+      "prompt": "I've got a pricing section on my site and it looks super generic and boring -- it's just three plain bordered cards in a row, each with a title, a price, a bulleted feature list, and a blue button. Can you redesign it so it actually has some personality? A single self-contained HTML file is fine.",
+      "expected_output": "A redesigned three-tier pricing section with a distinctive point of view, non-default typography, committed palette, and intentional layout -- clearly not the generic bordered-cards-with-blue-button look. Runs in a browser.",
+      "files": [],
+      "assertions": []
+    },
+    {
+      "id": 2,
+      "name": "logistics-dashboard-react",
+      "prompt": "Build a React dashboard component for a logistics company showing fleet status: active vehicles, deliveries in transit, and alerts. It's a serious operational tool that dispatchers stare at all day, so it needs to be readable and dense, but it should still look sharp and intentional -- not a generic admin template.",
+      "expected_output": "A React component for a data-dense operational dashboard that is readable (good contrast, clear hierarchy) yet visually intentional and distinctive; non-default fonts; committed palette; not a generic admin-template look.",
+      "files": [],
+      "assertions": []
+    }
+  ]
+}
